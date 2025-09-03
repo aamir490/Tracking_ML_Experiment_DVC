@@ -1,0 +1,4 @@
+[core]
+    remote = myremote
+['remote "myremote"']
+    url = /content/drive/MyDrive/MLOPS/Tracking_ML_Experiment_DVC/dvc-storage
