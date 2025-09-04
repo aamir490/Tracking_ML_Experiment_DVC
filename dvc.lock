@@ -1,0 +1,26 @@
+schema: '2.0'
+stages:
+  train_model:
+    cmd: python src/train.py
+    deps:
+    - path: data/students.csv
+      hash: md5
+      md5: e52b98df59b7394ebd7b5e40a4b88c76
+      size: 3982
+    - path: src/train.py
+      hash: md5
+      md5: d29874eda4701b3f00cd724558e82045
+      size: 2422
+    params:
+      params.yaml:
+        train.max_depth: 6
+        train.n_estimators: 200
+    outs:
+    - path: metrics.json
+      hash: md5
+      md5: 8b5d56bbd4225ea010c0b80a8054f0a5
+      size: 116
+    - path: models/student_model.pkl
+      hash: md5
+      md5: cf560459b9e5c6d86f176234a49d5a85
+      size: 772793
