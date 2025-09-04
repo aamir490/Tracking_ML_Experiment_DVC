@@ -1,0 +1,12 @@
+stages:
+  train_model:
+    cmd: python src/train.py
+    deps:
+    - data/students.csv
+    - src/train.py
+    params:
+    - train.max_depth
+    - train.n_estimators
+    outs:
+    - metrics.json
+    - models/student_model.pkl

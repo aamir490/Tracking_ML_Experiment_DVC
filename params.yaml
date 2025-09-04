@@ -3,10 +3,15 @@ model:
   type: random_forest
 
 train:
-  n_estimators: 100
+  n_estimators: 100 # n_estimators: 200
   max_depth: 6
   random_state: 42
 
 fit:
   test_size: 0.2
   epochs: 1    # if using a model that uses epochs (not needed for RF)
+
+
+
+
+
